@@ -19,7 +19,7 @@ cxx_compiler_version:
 docker_image:
 - quay.io/condaforge/linux-anvil-aarch64:alma10
 flatbuffers:
-- 25.9.23
+- 25.12.19
 libabseil:
 - '20260817'
 libprotobuf:
