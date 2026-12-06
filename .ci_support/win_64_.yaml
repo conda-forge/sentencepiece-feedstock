@@ -13,7 +13,7 @@ cxx_compiler:
 cxx_compiler_version:
 - '2022'
 flatbuffers:
-- 25.9.23
+- 25.12.19
 libabseil:
 - '20260817'
 libprotobuf:
